@@ -1,0 +1,601 @@
+User_ID,Age,Mood_Before,Energy_Level_Before,Stress_Level,Focus_Level_Before,Activity_Type,Time_Of_Day,Environment,Music_Genre,Tempo_BPM,Music_Mode,Playlist_Type,Duration_Listened,Replay_or_Skipped,Mood_After,Energy_Level_After,Focus_Level_After,Rating,category
+1,31,Neutral,9,1,2,Relaxing,Late Night,Quiet,Rock,67,Dorian,Focus,110.67,Skipped,Energized,4,9,5,positive
+2,30,Bored,2,10,9,Commuting,Late Night,Indoors,Classical,78,Dorian,Motivation,65.46,Replay,Focused,9,8,4,positive
+3,42,Happy,4,2,5,Studying,Afternoon,Outdoors,Jazz,67,Minor,Sleep,31.44,Replay,Motivated,10,2,5,positive
+4,18,Sad,9,7,5,Gaming,Morning,Noisy,Classical,118,Dorian,Sleep,110.29,Skipped,Happy,9,2,2,positive
+5,34,Bored,1,1,1,Gaming,Late Morning,Natural,Pop,136,Major,Focus,45.66,Skipped,Energized,2,7,2,positive
+6,42,Angry,2,10,7,Gaming,Afternoon,Outdoors,Jazz,127,Mixolydian,Focus,63.55,Replay,Inspired,5,2,5,positive
+7,21,Anxious,8,7,5,Commuting,Late Morning,Quiet,Ambient,139,Major,Workout,26.46,Skipped,Energized,5,2,3,positive
+8,34,Angry,10,8,8,Commuting,Night,Noisy,EDM,72,Dorian,Workout,100.02,Skipped,Energized,7,1,2,positive
+9,32,Sad,7,8,6,Commuting,Late Night,Quiet,Ambient,76,Minor,Mindfulness,75.54,Skipped,Motivated,3,2,3,positive
+10,43,Excited,7,6,6,Exercising,Late Morning,Natural,Hip-hop,146,Dorian,Focus,29.05,Skipped,Focused,1,2,4,positive
+11,42,Sad,6,5,5,Commuting,Evening,Quiet,Lo-fi,112,Mixolydian,Sleep,30.21,Replay,Energized,4,10,5,positive
+12,45,Neutral,9,7,1,Studying,Night,Natural,Jazz,65,Major,Focus,86.86,Skipped,Inspired,6,1,1,positive
+13,34,Neutral,4,2,7,Working,Evening,Quiet,EDM,134,Mixolydian,Workout,86.75,Replay,Happy,8,9,1,positive
+14,25,Happy,6,10,1,Gaming,Evening,Café,Hip-hop,72,Major,Mindfulness,70.24,Skipped,Happy,1,5,5,positive
+15,18,Calm,9,9,7,Gaming,Morning,Café,Classical,153,Mixolydian,Focus,74.5,Skipped,Focused,2,3,4,positive
+16,30,Sad,9,6,7,Gaming,Evening,Natural,Instrumental,162,Major,Workout,65.7,Replay,Energized,4,7,5,positive
+17,37,Frustrated,7,2,5,Gaming,Evening,Indoors,Lo-fi,97,Dorian,Motivation,119.73,Skipped,Happy,6,5,4,positive
+18,36,Bored,3,3,2,Relaxing,Late Night,Noisy,Rock,101,Major,Relaxation,44.16,Skipped,Happy,5,2,5,positive
+19,44,Tired,9,8,2,Working,Late Morning,Noisy,Instrumental,125,Dorian,Relaxation,102.94,Replay,Happy,1,9,1,positive
+20,19,Frustrated,10,3,4,Studying,Late Night,Café,Pop,166,Mixolydian,Workout,103.35,Replay,Inspired,3,1,1,positive
+21,34,Bored,3,3,8,Meditating,Late Night,Indoors,Ambient,154,Mixolydian,Motivation,61.12,Skipped,Happy,7,4,2,positive
+22,45,Happy,8,10,7,Exercising,Late Morning,Office,Hip-hop,110,Dorian,Motivation,44.05,Replay,Happy,4,5,5,positive
+23,29,Happy,10,6,1,Meditating,Late Night,Outdoors,EDM,175,Major,Workout,48.75,Skipped,Inspired,6,4,1,positive
+24,40,Calm,7,5,4,Meditating,Late Night,Office,Instrumental,118,Dorian,Focus,33.89,Skipped,Energized,7,9,5,positive
+25,21,Sad,3,7,2,Relaxing,Evening,Café,Rock,174,Dorian,Workout,16.66,Replay,Happy,4,7,2,positive
+26,25,Tired,6,3,3,Commuting,Late Morning,Noisy,Rock,162,Major,Motivation,45.51,Replay,Motivated,10,4,5,positive
+27,27,Excited,8,1,9,Gaming,Evening,Outdoors,Instrumental,125,Mixolydian,Focus,70.43,Replay,Inspired,1,6,5,positive
+28,31,Neutral,8,9,3,Working,Night,Office,Hip-hop,143,Major,Sleep,116.89,Replay,Motivated,7,9,1,positive
+29,31,Excited,9,2,10,Studying,Night,Noisy,Hip-hop,70,Dorian,Focus,95.37,Skipped,Focused,5,7,2,positive
+30,37,Happy,8,4,2,Commuting,Morning,Noisy,Rock,68,Major,Mindfulness,44.83,Skipped,Inspired,6,5,1,positive
+31,42,Calm,1,2,6,Working,Morning,Noisy,Hip-hop,91,Major,Sleep,71.89,Replay,Inspired,5,6,4,positive
+32,34,Anxious,2,2,4,Studying,Evening,Café,Lo-fi,120,Minor,Workout,71.43,Skipped,Happy,5,1,4,positive
+33,20,Neutral,8,3,4,Relaxing,Afternoon,Noisy,Instrumental,144,Minor,Relaxation,95.61,Skipped,Energized,2,5,1,positive
+34,36,Sad,3,6,3,Working,Evening,Noisy,Pop,113,Mixolydian,Motivation,55.44,Skipped,Energized,3,2,1,positive
+35,39,Calm,9,9,7,Studying,Afternoon,Indoors,Jazz,125,Dorian,Sleep,102.58,Replay,Motivated,5,4,2,positive
+36,18,Frustrated,1,5,6,Studying,Night,Office,Hip-hop,150,Minor,Sleep,58.85,Skipped,Inspired,9,5,2,positive
+37,21,Excited,1,3,5,Commuting,Morning,Office,Lo-fi,158,Minor,Workout,18.9,Skipped,Focused,3,3,4,positive
+38,42,Calm,6,8,8,Working,Night,Outdoors,Lo-fi,137,Mixolydian,Sleep,13.91,Skipped,Motivated,1,10,1,positive
+39,40,Neutral,1,9,2,Exercising,Late Morning,Quiet,Ambient,151,Minor,Focus,34.08,Replay,Inspired,9,4,3,positive
+40,30,Bored,10,7,6,Working,Night,Quiet,Instrumental,101,Mixolydian,Sleep,75.01,Replay,Happy,5,3,2,positive
+41,28,Bored,7,2,5,Studying,Afternoon,Outdoors,Ambient,164,Mixolydian,Focus,17.87,Skipped,Energized,7,2,2,positive
+42,35,Angry,10,7,2,Working,Late Night,Quiet,Instrumental,139,Major,Workout,39.1,Replay,Motivated,10,8,3,positive
+43,21,Tired,2,10,4,Studying,Afternoon,Office,Ambient,142,Mixolydian,Mindfulness,59.4,Replay,Happy,8,5,3,positive
+44,45,Angry,1,1,6,Studying,Afternoon,Indoors,Jazz,85,Dorian,Relaxation,61.01,Replay,Motivated,10,4,4,positive
+45,29,Neutral,9,1,7,Relaxing,Evening,Café,EDM,146,Major,Mindfulness,101.42,Skipped,Happy,5,6,2,positive
+46,39,Neutral,6,8,4,Studying,Night,Outdoors,Hip-hop,80,Major,Motivation,75.65,Skipped,Happy,7,7,4,positive
+47,42,Happy,4,3,3,Relaxing,Late Night,Noisy,Ambient,108,Mixolydian,Sleep,3.98,Replay,Focused,2,4,4,positive
+48,35,Happy,9,7,1,Working,Late Night,Indoors,Rock,96,Major,Relaxation,84.76,Replay,Energized,3,8,2,positive
+49,30,Frustrated,4,7,1,Working,Late Night,Outdoors,Ambient,68,Dorian,Mindfulness,23.56,Replay,Energized,6,10,5,positive
+50,40,Frustrated,3,8,8,Studying,Evening,Café,Instrumental,116,Dorian,Focus,90.78,Skipped,Happy,7,2,1,positive
+51,36,Bored,2,6,1,Exercising,Morning,Café,EDM,118,Mixolydian,Relaxation,77.29,Replay,Energized,8,3,3,positive
+52,31,Angry,6,7,10,Gaming,Late Night,Office,Hip-hop,95,Mixolydian,Motivation,20.29,Skipped,Happy,4,10,5,positive
+53,25,Bored,10,4,1,Gaming,Late Night,Outdoors,Ambient,90,Minor,Relaxation,96.29,Replay,Motivated,10,4,2,positive
+54,38,Frustrated,3,8,9,Working,Afternoon,Office,Lo-fi,140,Dorian,Sleep,69.93,Replay,Focused,2,1,3,positive
+55,41,Bored,2,6,4,Relaxing,Morning,Café,Jazz,139,Mixolydian,Focus,47.64,Replay,Energized,2,6,4,positive
+56,39,Frustrated,5,3,10,Studying,Late Night,Office,EDM,95,Major,Relaxation,23.63,Replay,Motivated,9,8,5,positive
+57,29,Neutral,2,2,3,Relaxing,Late Night,Office,Jazz,95,Major,Focus,67.62,Replay,Focused,4,10,5,positive
+58,20,Frustrated,7,8,2,Exercising,Morning,Quiet,Classical,93,Dorian,Relaxation,49.69,Replay,Energized,2,4,4,positive
+59,34,Calm,10,1,6,Working,Night,Café,Instrumental,115,Mixolydian,Focus,25.12,Replay,Focused,10,7,2,positive
+60,24,Calm,7,5,6,Studying,Afternoon,Café,Pop,100,Minor,Relaxation,61.23,Skipped,Energized,7,5,1,positive
+61,44,Frustrated,2,2,8,Working,Morning,Indoors,Lo-fi,147,Dorian,Motivation,63.61,Skipped,Energized,10,8,4,positive
+62,19,Tired,8,10,10,Meditating,Afternoon,Quiet,Lo-fi,89,Major,Workout,113.05,Skipped,Focused,1,9,2,positive
+63,21,Calm,6,8,10,Exercising,Late Night,Natural,Instrumental,103,Mixolydian,Mindfulness,104.91,Replay,Motivated,7,2,1,positive
+64,21,Anxious,5,9,7,Meditating,Afternoon,Noisy,Jazz,79,Major,Relaxation,31.27,Replay,Happy,7,10,4,positive
+65,21,Excited,4,4,9,Exercising,Evening,Café,Jazz,146,Dorian,Motivation,77.38,Skipped,Inspired,5,10,5,positive
+66,31,Happy,4,2,10,Gaming,Evening,Noisy,Jazz,126,Major,Workout,49.57,Skipped,Focused,10,3,1,positive
+67,36,Bored,2,6,3,Exercising,Late Night,Café,Classical,63,Minor,Workout,99.42,Replay,Focused,3,2,3,positive
+68,42,Bored,1,4,2,Exercising,Late Night,Quiet,Jazz,164,Dorian,Sleep,41.37,Skipped,Inspired,7,10,2,positive
+69,23,Bored,9,6,2,Relaxing,Morning,Noisy,Hip-hop,127,Major,Workout,47.92,Skipped,Focused,8,4,4,positive
+70,26,Tired,9,1,7,Meditating,Late Morning,Outdoors,Hip-hop,60,Mixolydian,Motivation,59.69,Skipped,Inspired,5,7,4,positive
+71,34,Neutral,10,4,8,Meditating,Afternoon,Café,Lo-fi,78,Dorian,Motivation,89.97,Replay,Focused,4,5,4,positive
+72,27,Bored,1,4,1,Working,Late Night,Café,Lo-fi,177,Minor,Focus,102.74,Skipped,Energized,6,5,1,positive
+73,20,Frustrated,5,9,4,Exercising,Afternoon,Quiet,Rock,142,Mixolydian,Motivation,77.76,Replay,Inspired,3,5,4,positive
+74,23,Angry,3,2,3,Exercising,Evening,Café,Hip-hop,161,Major,Mindfulness,31.6,Replay,Inspired,10,7,2,positive
+75,24,Anxious,9,1,6,Working,Morning,Noisy,Pop,128,Mixolydian,Relaxation,75.62,Replay,Motivated,3,6,4,positive
+76,24,Frustrated,4,1,6,Relaxing,Evening,Café,Classical,63,Dorian,Mindfulness,36.06,Replay,Energized,10,1,3,positive
+77,36,Anxious,8,10,8,Gaming,Late Night,Café,Jazz,180,Dorian,Workout,106.85,Skipped,Happy,8,2,3,positive
+78,31,Excited,10,6,8,Gaming,Morning,Outdoors,Lo-fi,76,Minor,Mindfulness,87.16,Replay,Focused,9,5,4,positive
+79,31,Neutral,8,6,7,Working,Night,Office,Ambient,178,Major,Workout,21.75,Replay,Motivated,2,5,3,positive
+80,29,Excited,2,2,9,Studying,Afternoon,Office,EDM,96,Dorian,Sleep,55.79,Skipped,Happy,6,3,2,positive
+81,20,Angry,7,3,3,Commuting,Evening,Café,Instrumental,153,Mixolydian,Sleep,104.07,Replay,Happy,10,1,2,positive
+82,40,Anxious,5,4,5,Studying,Late Night,Natural,EDM,74,Major,Workout,109.76,Replay,Happy,10,7,4,positive
+83,23,Frustrated,5,9,1,Meditating,Night,Outdoors,Instrumental,148,Minor,Workout,53.76,Skipped,Inspired,7,2,3,positive
+84,23,Frustrated,8,2,8,Commuting,Morning,Outdoors,Hip-hop,155,Mixolydian,Mindfulness,69.88,Replay,Focused,8,9,4,positive
+85,30,Calm,2,9,1,Meditating,Night,Office,Jazz,90,Mixolydian,Motivation,32.96,Replay,Inspired,8,10,3,positive
+86,23,Sad,1,2,4,Exercising,Evening,Quiet,Lo-fi,150,Minor,Workout,76.74,Replay,Inspired,7,8,1,positive
+87,31,Excited,2,4,8,Meditating,Morning,Office,Rock,101,Minor,Workout,18.18,Skipped,Focused,1,3,1,positive
+88,28,Bored,3,10,1,Relaxing,Morning,Noisy,Lo-fi,166,Mixolydian,Sleep,3.02,Skipped,Energized,7,6,5,positive
+89,25,Calm,2,3,9,Meditating,Morning,Quiet,Rock,173,Minor,Sleep,82.68,Replay,Inspired,4,4,1,positive
+90,37,Angry,4,5,3,Studying,Late Morning,Indoors,Rock,90,Dorian,Workout,70.04,Skipped,Inspired,1,1,1,positive
+91,42,Calm,7,8,4,Exercising,Morning,Quiet,Instrumental,94,Mixolydian,Sleep,109.44,Replay,Motivated,2,4,3,positive
+92,39,Calm,3,9,2,Relaxing,Morning,Café,Lo-fi,108,Dorian,Mindfulness,70.49,Skipped,Happy,2,8,2,positive
+93,35,Sad,6,6,6,Studying,Late Morning,Café,Classical,82,Minor,Sleep,15.58,Skipped,Inspired,2,8,5,positive
+94,45,Tired,6,5,5,Exercising,Morning,Natural,Pop,130,Mixolydian,Workout,11.21,Replay,Motivated,9,6,3,positive
+95,30,Frustrated,10,10,9,Relaxing,Late Morning,Outdoors,Classical,180,Mixolydian,Workout,80.07,Replay,Inspired,9,5,5,positive
+96,36,Excited,1,6,4,Relaxing,Afternoon,Café,Instrumental,164,Minor,Mindfulness,27.34,Replay,Focused,10,7,4,positive
+97,28,Anxious,10,9,3,Gaming,Night,Noisy,Classical,159,Major,Mindfulness,29.44,Skipped,Happy,7,5,2,positive
+98,37,Excited,8,8,5,Meditating,Afternoon,Natural,Pop,143,Major,Focus,5.14,Skipped,Focused,3,8,1,positive
+99,35,Neutral,7,5,8,Commuting,Afternoon,Quiet,Ambient,62,Major,Sleep,66.56,Skipped,Energized,6,7,1,positive
+100,18,Sad,9,3,2,Relaxing,Afternoon,Quiet,Ambient,144,Dorian,Sleep,55.07,Replay,Happy,7,1,1,positive
+101,34,Sad,1,5,6,Relaxing,Late Night,Natural,Rock,164,Mixolydian,Relaxation,115.47,Skipped,Motivated,6,4,4,positive
+102,21,Happy,2,1,8,Commuting,Afternoon,Quiet,Pop,88,Major,Relaxation,11.6,Replay,Energized,9,10,5,positive
+103,19,Angry,4,1,1,Commuting,Morning,Café,Hip-hop,79,Mixolydian,Sleep,20.15,Skipped,Motivated,3,4,5,positive
+104,37,Tired,4,3,8,Working,Late Morning,Café,Classical,178,Minor,Workout,24.31,Skipped,Happy,7,8,5,positive
+105,30,Happy,6,6,4,Relaxing,Night,Noisy,Rock,174,Major,Relaxation,58.61,Skipped,Focused,2,5,4,positive
+106,19,Anxious,4,10,4,Studying,Late Morning,Natural,Hip-hop,118,Major,Relaxation,79.02,Replay,Happy,2,9,4,positive
+107,21,Anxious,2,5,3,Gaming,Afternoon,Café,Jazz,85,Dorian,Motivation,68.47,Skipped,Focused,10,8,2,positive
+108,29,Frustrated,5,2,2,Meditating,Late Night,Noisy,Classical,83,Mixolydian,Relaxation,63.59,Skipped,Inspired,9,8,1,positive
+109,45,Sad,6,5,10,Relaxing,Late Night,Natural,EDM,149,Dorian,Sleep,60.91,Skipped,Inspired,1,5,5,positive
+110,22,Frustrated,10,7,3,Working,Afternoon,Natural,EDM,104,Mixolydian,Focus,30.47,Replay,Inspired,5,8,4,positive
+111,36,Excited,6,2,2,Relaxing,Night,Café,Jazz,177,Mixolydian,Motivation,85.72,Skipped,Focused,10,1,3,positive
+112,42,Frustrated,6,2,3,Commuting,Late Morning,Office,Lo-fi,76,Major,Sleep,86.54,Skipped,Motivated,1,1,2,positive
+113,19,Sad,7,5,5,Commuting,Evening,Indoors,Instrumental,157,Major,Sleep,88.48,Replay,Happy,6,7,2,positive
+114,19,Neutral,9,8,3,Relaxing,Late Morning,Café,Hip-hop,140,Minor,Focus,79.76,Replay,Focused,3,6,2,positive
+115,31,Excited,9,8,8,Exercising,Late Morning,Quiet,Hip-hop,150,Minor,Motivation,34.34,Replay,Inspired,8,7,3,positive
+116,29,Sad,6,8,5,Working,Late Morning,Outdoors,EDM,84,Minor,Mindfulness,65.48,Replay,Energized,10,4,3,positive
+117,34,Neutral,2,5,4,Relaxing,Evening,Indoors,Pop,171,Mixolydian,Motivation,43.28,Replay,Energized,3,8,2,positive
+118,38,Anxious,2,3,5,Meditating,Night,Natural,Lo-fi,145,Minor,Relaxation,102.61,Skipped,Energized,4,10,3,positive
+119,32,Sad,1,5,8,Meditating,Morning,Café,Ambient,94,Mixolydian,Relaxation,82.44,Replay,Energized,9,9,5,positive
+120,41,Neutral,8,10,1,Commuting,Late Morning,Café,Rock,116,Dorian,Mindfulness,62.41,Replay,Inspired,3,5,4,positive
+121,41,Happy,8,9,2,Studying,Night,Noisy,Classical,165,Minor,Focus,117.71,Replay,Inspired,6,3,1,positive
+122,44,Frustrated,1,1,10,Studying,Night,Outdoors,Rock,145,Minor,Sleep,115.8,Skipped,Motivated,3,7,1,positive
+123,35,Neutral,6,9,5,Relaxing,Afternoon,Café,Classical,99,Mixolydian,Motivation,56.86,Skipped,Energized,5,8,3,positive
+124,33,Excited,9,9,10,Commuting,Morning,Outdoors,Hip-hop,105,Minor,Sleep,66.71,Skipped,Focused,2,8,4,positive
+125,44,Sad,2,7,2,Exercising,Afternoon,Café,Classical,164,Major,Sleep,111.02,Replay,Motivated,2,3,2,positive
+126,31,Calm,8,2,9,Gaming,Late Night,Noisy,Rock,139,Dorian,Motivation,4.2,Replay,Motivated,8,1,5,positive
+127,37,Anxious,3,2,6,Commuting,Evening,Office,Pop,118,Mixolydian,Workout,41.53,Skipped,Happy,1,5,5,positive
+128,33,Calm,4,1,5,Meditating,Evening,Outdoors,EDM,122,Dorian,Sleep,114.05,Replay,Happy,10,7,1,positive
+129,18,Calm,5,4,10,Gaming,Late Morning,Café,Jazz,153,Dorian,Sleep,78.19,Skipped,Focused,6,5,4,positive
+130,38,Neutral,6,5,5,Studying,Late Morning,Quiet,EDM,145,Minor,Workout,64.41,Skipped,Happy,9,7,1,positive
+131,31,Bored,7,6,9,Gaming,Late Night,Indoors,Instrumental,127,Major,Motivation,18.6,Skipped,Motivated,9,10,5,positive
+132,28,Tired,9,4,2,Working,Late Night,Natural,Hip-hop,145,Dorian,Mindfulness,54.35,Replay,Happy,2,2,1,positive
+133,18,Calm,6,3,3,Studying,Evening,Office,Jazz,73,Minor,Mindfulness,24.19,Skipped,Happy,8,3,5,positive
+134,35,Tired,10,4,8,Exercising,Afternoon,Noisy,Pop,120,Major,Sleep,103.56,Skipped,Inspired,8,10,4,positive
+135,39,Tired,1,10,7,Commuting,Morning,Office,EDM,100,Minor,Mindfulness,101.44,Skipped,Energized,4,7,4,positive
+136,26,Calm,1,6,8,Working,Evening,Indoors,Rock,174,Dorian,Focus,23.31,Replay,Happy,5,4,4,positive
+137,27,Frustrated,10,3,8,Gaming,Morning,Café,Hip-hop,68,Dorian,Motivation,76.16,Replay,Motivated,4,3,3,positive
+138,41,Angry,10,8,8,Exercising,Late Morning,Office,Ambient,102,Major,Workout,108.43,Skipped,Energized,5,3,3,positive
+139,30,Happy,8,10,3,Exercising,Night,Quiet,Classical,79,Dorian,Mindfulness,52.55,Skipped,Inspired,2,3,2,positive
+140,31,Bored,1,5,7,Meditating,Morning,Office,EDM,92,Mixolydian,Focus,58.36,Skipped,Focused,8,2,3,positive
+141,28,Neutral,5,1,3,Working,Evening,Quiet,Jazz,121,Dorian,Sleep,5.7,Replay,Motivated,4,2,3,positive
+142,45,Angry,8,7,1,Studying,Evening,Indoors,Instrumental,64,Minor,Focus,45.54,Skipped,Energized,8,6,5,positive
+143,38,Frustrated,4,4,2,Commuting,Evening,Outdoors,Jazz,62,Dorian,Focus,108.91,Replay,Motivated,6,6,1,positive
+144,42,Tired,8,6,9,Gaming,Morning,Indoors,Rock,86,Minor,Relaxation,97.32,Replay,Happy,4,9,3,positive
+145,41,Excited,1,2,9,Exercising,Late Night,Indoors,EDM,139,Major,Mindfulness,27.54,Replay,Inspired,2,6,1,positive
+146,24,Frustrated,10,9,9,Gaming,Afternoon,Noisy,EDM,106,Minor,Focus,118.07,Replay,Happy,1,8,5,positive
+147,39,Excited,5,5,3,Commuting,Evening,Indoors,Rock,113,Major,Sleep,6.46,Replay,Inspired,3,10,5,positive
+148,24,Angry,6,10,5,Relaxing,Evening,Indoors,Classical,80,Dorian,Motivation,28.05,Skipped,Happy,4,7,1,positive
+149,22,Excited,8,9,4,Commuting,Late Night,Outdoors,Classical,101,Mixolydian,Sleep,21.78,Skipped,Motivated,8,4,3,positive
+150,40,Bored,2,2,6,Exercising,Late Morning,Café,Classical,178,Mixolydian,Mindfulness,29.23,Skipped,Motivated,9,10,5,positive
+151,29,Neutral,7,7,8,Relaxing,Late Morning,Café,Hip-hop,108,Mixolydian,Relaxation,69.49,Skipped,Motivated,10,1,3,positive
+152,41,Happy,3,9,9,Gaming,Afternoon,Office,EDM,124,Mixolydian,Focus,27.4,Skipped,Focused,7,1,2,positive
+153,40,Bored,4,8,6,Meditating,Night,Outdoors,Ambient,96,Minor,Sleep,117.8,Skipped,Focused,10,1,1,positive
+154,42,Calm,2,6,4,Commuting,Afternoon,Office,Hip-hop,164,Dorian,Sleep,116.25,Skipped,Energized,2,2,5,positive
+155,24,Calm,7,8,7,Exercising,Morning,Quiet,Pop,81,Dorian,Relaxation,36.4,Skipped,Energized,4,2,3,positive
+156,33,Calm,10,10,3,Gaming,Late Night,Café,Jazz,106,Mixolydian,Relaxation,29.94,Replay,Happy,4,6,1,positive
+157,40,Calm,7,6,10,Relaxing,Late Morning,Quiet,Pop,120,Dorian,Workout,53.1,Replay,Happy,5,4,2,positive
+158,34,Anxious,4,1,9,Gaming,Evening,Indoors,Jazz,117,Dorian,Workout,42.48,Replay,Inspired,8,4,5,positive
+159,26,Calm,6,7,9,Gaming,Night,Natural,Pop,165,Minor,Workout,13.51,Replay,Happy,1,9,3,positive
+160,26,Bored,5,7,9,Working,Evening,Café,Instrumental,135,Dorian,Motivation,55.5,Skipped,Happy,2,9,5,positive
+161,35,Bored,6,4,1,Commuting,Late Night,Natural,EDM,110,Major,Sleep,39.83,Skipped,Motivated,5,9,5,positive
+162,33,Happy,5,6,6,Exercising,Late Night,Indoors,Hip-hop,151,Mixolydian,Motivation,80.22,Replay,Focused,4,4,5,positive
+163,29,Bored,1,8,3,Working,Afternoon,Office,Pop,180,Dorian,Mindfulness,76.13,Skipped,Focused,1,5,4,positive
+164,34,Calm,8,1,8,Relaxing,Evening,Noisy,Ambient,145,Mixolydian,Sleep,76.66,Skipped,Motivated,10,1,2,positive
+165,28,Bored,7,5,1,Meditating,Night,Quiet,Hip-hop,68,Mixolydian,Mindfulness,100.98,Skipped,Focused,5,8,1,positive
+166,29,Frustrated,5,1,3,Exercising,Night,Café,Pop,158,Major,Sleep,15.64,Skipped,Motivated,3,1,1,positive
+167,41,Calm,7,7,7,Working,Late Morning,Indoors,Hip-hop,101,Major,Workout,105.84,Replay,Inspired,6,9,2,positive
+168,38,Calm,5,4,2,Meditating,Afternoon,Noisy,Rock,179,Major,Motivation,71.65,Replay,Focused,8,3,2,positive
+169,36,Anxious,10,2,5,Exercising,Morning,Quiet,EDM,177,Minor,Focus,10.05,Skipped,Motivated,2,4,5,positive
+170,34,Bored,6,8,6,Studying,Evening,Natural,Rock,151,Dorian,Sleep,6.7,Skipped,Focused,6,3,4,positive
+171,21,Anxious,7,5,1,Working,Late Morning,Outdoors,EDM,80,Major,Sleep,47.39,Replay,Motivated,2,3,2,positive
+172,43,Happy,9,10,3,Meditating,Afternoon,Indoors,Jazz,149,Dorian,Sleep,49.93,Skipped,Focused,6,3,1,positive
+173,34,Anxious,8,2,8,Relaxing,Night,Outdoors,Lo-fi,137,Minor,Mindfulness,38.21,Skipped,Motivated,9,4,3,positive
+174,34,Calm,10,6,1,Relaxing,Night,Natural,Ambient,148,Dorian,Motivation,21.59,Replay,Happy,6,7,1,positive
+175,34,Sad,7,9,1,Commuting,Late Night,Office,Hip-hop,79,Mixolydian,Focus,106.04,Skipped,Energized,7,7,3,positive
+176,43,Happy,6,2,7,Studying,Night,Quiet,Ambient,84,Major,Focus,85.68,Replay,Focused,6,8,4,positive
+177,38,Frustrated,2,3,2,Relaxing,Late Night,Café,Ambient,120,Minor,Focus,96.25,Skipped,Inspired,10,2,4,positive
+178,37,Anxious,8,5,1,Gaming,Morning,Noisy,Classical,94,Dorian,Motivation,75.19,Replay,Energized,10,5,4,positive
+179,24,Calm,2,3,1,Commuting,Afternoon,Office,Classical,94,Mixolydian,Motivation,105.56,Replay,Happy,7,6,5,positive
+180,31,Sad,2,6,3,Commuting,Night,Natural,EDM,178,Mixolydian,Relaxation,78.63,Replay,Focused,9,5,4,positive
+181,32,Sad,2,9,7,Exercising,Evening,Café,Hip-hop,77,Dorian,Sleep,54.25,Skipped,Focused,8,4,4,positive
+182,21,Tired,9,4,7,Relaxing,Night,Natural,Classical,89,Major,Mindfulness,32.43,Skipped,Motivated,8,2,5,positive
+183,24,Angry,3,5,9,Exercising,Night,Office,Lo-fi,81,Major,Workout,113.05,Replay,Focused,6,2,3,positive
+184,45,Bored,1,4,6,Working,Night,Quiet,Instrumental,179,Dorian,Motivation,75.76,Replay,Energized,9,6,3,positive
+185,30,Frustrated,6,6,1,Exercising,Night,Café,EDM,132,Dorian,Sleep,48.01,Skipped,Motivated,5,2,2,positive
+186,34,Angry,10,4,10,Exercising,Late Morning,Office,EDM,108,Mixolydian,Relaxation,96.29,Skipped,Happy,7,2,2,positive
+187,45,Frustrated,10,3,1,Commuting,Late Night,Natural,EDM,93,Minor,Motivation,46.8,Skipped,Focused,8,8,4,positive
+188,21,Calm,6,4,7,Meditating,Afternoon,Café,Ambient,132,Minor,Mindfulness,66.37,Skipped,Energized,7,6,5,positive
+189,31,Tired,5,3,8,Relaxing,Evening,Indoors,Instrumental,144,Dorian,Relaxation,25.85,Replay,Happy,2,7,5,positive
+190,29,Sad,5,2,8,Relaxing,Late Night,Café,Jazz,129,Minor,Mindfulness,78.6,Replay,Energized,7,2,5,positive
+191,35,Neutral,8,4,2,Meditating,Evening,Café,Rock,121,Dorian,Focus,98.29,Replay,Motivated,2,7,5,positive
+192,28,Anxious,9,4,5,Gaming,Morning,Office,Rock,128,Minor,Workout,28.25,Replay,Motivated,4,4,1,positive
+193,42,Frustrated,5,3,5,Relaxing,Night,Outdoors,Ambient,77,Minor,Focus,99.38,Skipped,Inspired,3,6,2,positive
+194,21,Excited,4,4,4,Commuting,Morning,Office,EDM,91,Major,Relaxation,9.59,Replay,Focused,5,3,5,positive
+195,19,Bored,1,9,4,Gaming,Evening,Indoors,Jazz,89,Mixolydian,Focus,31.07,Skipped,Inspired,9,6,2,positive
+196,38,Excited,9,1,2,Working,Morning,Indoors,Instrumental,137,Mixolydian,Motivation,5.43,Skipped,Motivated,10,6,4,positive
+197,35,Calm,5,2,6,Gaming,Late Morning,Indoors,Jazz,176,Mixolydian,Mindfulness,11.05,Skipped,Happy,9,6,3,positive
+198,18,Excited,7,1,8,Exercising,Morning,Office,Pop,173,Minor,Relaxation,80.27,Replay,Inspired,8,1,2,positive
+199,32,Anxious,10,5,2,Commuting,Late Night,Indoors,Hip-hop,156,Mixolydian,Motivation,27.04,Replay,Motivated,8,1,3,positive
+200,30,Sad,10,9,9,Exercising,Morning,Quiet,Rock,103,Major,Sleep,38.79,Skipped,Inspired,2,9,2,positive
+201,21,Neutral,2,7,8,Working,Morning,Quiet,Lo-fi,76,Minor,Mindfulness,80.41,Replay,Balanced,1,4,5,neutral
+202,42,Bored,8,2,4,Exercising,Evening,Natural,Instrumental,94,Dorian,Relaxation,37.93,Skipped,Neutral,5,10,2,neutral
+203,43,Frustrated,3,3,2,Commuting,Late Night,Office,Classical,70,Mixolydian,Relaxation,105.51,Replay,Calm,5,2,3,neutral
+204,19,Bored,7,8,8,Gaming,Afternoon,Quiet,Pop,103,Mixolydian,Relaxation,9.44,Replay,Balanced,4,7,2,neutral
+205,25,Tired,7,10,6,Working,Evening,Indoors,Pop,126,Major,Sleep,70.71,Replay,Balanced,6,8,3,neutral
+206,18,Frustrated,1,3,7,Studying,Morning,Indoors,Classical,136,Major,Focus,74.2,Replay,Calm,1,3,3,neutral
+207,25,Frustrated,4,7,3,Gaming,Late Morning,Indoors,Hip-hop,129,Dorian,Workout,42.07,Replay,Balanced,1,3,2,neutral
+208,33,Calm,2,1,4,Exercising,Late Night,Indoors,Rock,146,Minor,Mindfulness,96.93,Replay,Calm,1,5,5,neutral
+209,38,Sad,4,6,2,Relaxing,Morning,Office,Jazz,63,Dorian,Focus,16.59,Skipped,Neutral,1,1,4,neutral
+210,24,Happy,7,7,3,Exercising,Late Morning,Office,Hip-hop,70,Mixolydian,Mindfulness,6.29,Replay,Calm,10,2,4,neutral
+211,38,Bored,3,5,1,Working,Night,Office,EDM,140,Mixolydian,Focus,110.37,Skipped,Balanced,4,6,2,neutral
+212,39,Angry,5,10,8,Meditating,Late Morning,Outdoors,Hip-hop,145,Minor,Workout,46.87,Replay,Calm,9,2,5,neutral
+213,32,Neutral,1,8,4,Working,Late Morning,Café,Ambient,170,Mixolydian,Relaxation,107.84,Skipped,Neutral,8,1,2,neutral
+214,43,Calm,10,10,3,Meditating,Night,Natural,Instrumental,136,Major,Relaxation,99.64,Skipped,Neutral,7,6,4,neutral
+215,34,Excited,5,9,4,Commuting,Morning,Café,Rock,155,Major,Sleep,77.62,Replay,Calm,4,10,4,neutral
+216,35,Excited,9,8,4,Exercising,Evening,Natural,Rock,96,Minor,Sleep,55.43,Replay,Balanced,3,6,5,neutral
+217,38,Anxious,5,4,8,Relaxing,Night,Noisy,Pop,87,Minor,Motivation,67.3,Replay,Calm,9,5,5,neutral
+218,18,Calm,8,10,4,Exercising,Afternoon,Outdoors,Lo-fi,164,Dorian,Relaxation,52.81,Replay,Balanced,5,10,3,neutral
+219,44,Sad,5,5,1,Studying,Late Morning,Natural,Lo-fi,116,Mixolydian,Focus,90.87,Replay,Calm,2,2,4,neutral
+220,22,Sad,3,1,6,Working,Morning,Quiet,Pop,68,Major,Motivation,84.62,Skipped,Neutral,9,10,2,neutral
+221,29,Happy,8,1,8,Gaming,Late Night,Indoors,EDM,167,Dorian,Workout,53.68,Skipped,Neutral,10,1,2,neutral
+222,31,Bored,3,2,2,Gaming,Late Night,Quiet,Classical,121,Mixolydian,Sleep,26.55,Replay,Balanced,1,8,3,neutral
+223,33,Angry,7,6,10,Studying,Late Night,Quiet,Jazz,143,Mixolydian,Relaxation,56.1,Skipped,Neutral,9,4,2,neutral
+224,44,Excited,7,6,3,Gaming,Afternoon,Natural,Instrumental,145,Dorian,Mindfulness,45.7,Replay,Calm,6,10,3,neutral
+225,27,Calm,4,3,2,Working,Afternoon,Office,Ambient,128,Dorian,Workout,41.27,Skipped,Calm,10,2,5,neutral
+226,28,Calm,9,6,9,Gaming,Late Morning,Quiet,Rock,65,Minor,Workout,85.07,Skipped,Calm,10,9,4,neutral
+227,43,Neutral,3,1,5,Working,Morning,Café,EDM,66,Dorian,Motivation,116.13,Skipped,Neutral,7,10,2,neutral
+228,37,Neutral,6,2,6,Meditating,Morning,Outdoors,Jazz,141,Major,Focus,25.95,Replay,Balanced,7,10,4,neutral
+229,41,Happy,8,5,6,Relaxing,Night,Noisy,Lo-fi,176,Dorian,Mindfulness,17.93,Skipped,Calm,1,8,5,neutral
+230,18,Calm,6,7,9,Commuting,Evening,Office,Lo-fi,74,Mixolydian,Focus,37.05,Replay,Balanced,5,9,5,neutral
+231,30,Happy,8,9,2,Commuting,Late Night,Office,Instrumental,145,Dorian,Mindfulness,32.93,Replay,Neutral,2,7,3,neutral
+232,34,Tired,8,9,6,Relaxing,Morning,Outdoors,Pop,111,Minor,Relaxation,20.16,Skipped,Calm,4,4,3,neutral
+233,40,Anxious,5,9,5,Studying,Morning,Natural,Instrumental,111,Major,Relaxation,31.67,Skipped,Neutral,2,10,4,neutral
+234,31,Bored,7,3,5,Commuting,Evening,Office,Classical,61,Dorian,Relaxation,79.7,Replay,Calm,3,3,1,neutral
+235,40,Neutral,9,10,9,Exercising,Late Night,Indoors,Ambient,105,Mixolydian,Focus,62.01,Skipped,Balanced,7,2,4,neutral
+236,34,Angry,3,4,8,Exercising,Morning,Café,Jazz,132,Major,Relaxation,52.42,Replay,Balanced,3,10,1,neutral
+237,36,Frustrated,6,5,7,Meditating,Late Morning,Quiet,Ambient,123,Major,Sleep,66.57,Skipped,Calm,9,6,2,neutral
+238,37,Happy,5,6,10,Relaxing,Morning,Natural,EDM,128,Dorian,Workout,5.39,Replay,Calm,5,7,1,neutral
+239,35,Neutral,8,2,5,Studying,Late Morning,Outdoors,Pop,171,Mixolydian,Sleep,66.14,Skipped,Balanced,9,4,3,neutral
+240,40,Happy,5,7,3,Meditating,Night,Café,Hip-hop,94,Minor,Focus,116.38,Skipped,Balanced,1,9,4,neutral
+241,36,Frustrated,10,7,3,Relaxing,Morning,Café,Lo-fi,93,Mixolydian,Relaxation,31.23,Replay,Neutral,8,10,1,neutral
+242,35,Anxious,2,4,9,Studying,Late Morning,Outdoors,EDM,128,Major,Mindfulness,117.59,Replay,Balanced,1,8,3,neutral
+243,22,Sad,10,2,4,Gaming,Night,Office,Hip-hop,121,Dorian,Relaxation,42.32,Skipped,Calm,7,2,2,neutral
+244,43,Angry,9,3,6,Relaxing,Afternoon,Indoors,Rock,89,Dorian,Sleep,79.83,Skipped,Calm,2,6,4,neutral
+245,37,Neutral,10,1,10,Studying,Morning,Outdoors,Jazz,128,Major,Focus,35.91,Replay,Calm,7,3,1,neutral
+246,37,Happy,9,7,5,Commuting,Morning,Quiet,Jazz,99,Major,Mindfulness,9.5,Skipped,Calm,10,8,2,neutral
+247,30,Sad,2,10,5,Gaming,Evening,Noisy,Classical,179,Minor,Relaxation,103.99,Skipped,Calm,8,7,2,neutral
+248,28,Frustrated,5,6,5,Relaxing,Late Night,Office,Pop,62,Major,Mindfulness,56.89,Replay,Neutral,8,3,5,neutral
+249,19,Frustrated,8,6,4,Studying,Late Night,Outdoors,Pop,105,Dorian,Mindfulness,56.93,Skipped,Balanced,6,8,5,neutral
+250,41,Excited,10,7,2,Studying,Night,Office,Instrumental,175,Major,Relaxation,114.26,Replay,Balanced,10,9,4,neutral
+251,43,Anxious,3,7,1,Gaming,Morning,Café,Instrumental,147,Major,Motivation,14.01,Skipped,Balanced,8,10,5,neutral
+252,20,Sad,7,1,4,Relaxing,Morning,Quiet,Pop,108,Major,Relaxation,105.44,Replay,Neutral,2,7,4,neutral
+253,20,Anxious,4,3,7,Relaxing,Afternoon,Natural,EDM,135,Minor,Relaxation,95.49,Skipped,Calm,4,8,3,neutral
+254,39,Happy,1,10,7,Working,Night,Quiet,Instrumental,148,Minor,Workout,24.36,Replay,Balanced,7,1,5,neutral
+255,21,Anxious,7,4,1,Relaxing,Late Night,Indoors,Hip-hop,89,Major,Workout,111.62,Skipped,Calm,7,9,1,neutral
+256,25,Frustrated,6,8,9,Commuting,Morning,Indoors,Rock,161,Major,Sleep,70.6,Replay,Calm,6,10,1,neutral
+257,35,Anxious,5,5,4,Commuting,Evening,Indoors,Lo-fi,174,Minor,Motivation,115.81,Skipped,Balanced,3,9,2,neutral
+258,32,Anxious,8,5,8,Working,Late Morning,Noisy,Rock,177,Dorian,Motivation,95.92,Replay,Neutral,3,6,5,neutral
+259,35,Excited,3,9,3,Relaxing,Afternoon,Natural,Hip-hop,131,Mixolydian,Mindfulness,40.45,Skipped,Calm,3,6,4,neutral
+260,34,Neutral,8,5,4,Gaming,Night,Office,Instrumental,162,Mixolydian,Focus,105.17,Replay,Neutral,2,3,3,neutral
+261,34,Frustrated,7,9,2,Studying,Late Night,Café,Instrumental,122,Mixolydian,Focus,105.58,Skipped,Neutral,1,3,2,neutral
+262,28,Frustrated,2,2,4,Studying,Evening,Noisy,Pop,114,Major,Mindfulness,8.66,Skipped,Calm,3,4,4,neutral
+263,18,Bored,5,9,6,Working,Night,Indoors,Pop,153,Minor,Sleep,109.95,Replay,Calm,6,10,5,neutral
+264,29,Excited,8,8,1,Studying,Late Morning,Café,Ambient,138,Mixolydian,Motivation,6.06,Replay,Neutral,7,4,4,neutral
+265,45,Anxious,9,9,9,Meditating,Morning,Outdoors,Instrumental,116,Mixolydian,Relaxation,27.8,Replay,Balanced,6,5,5,neutral
+266,44,Excited,10,4,4,Gaming,Morning,Quiet,Jazz,114,Mixolydian,Workout,112.9,Replay,Neutral,7,6,3,neutral
+267,24,Happy,2,2,6,Commuting,Evening,Noisy,Ambient,108,Minor,Mindfulness,61.38,Skipped,Neutral,9,1,1,neutral
+268,23,Angry,6,5,2,Relaxing,Late Morning,Café,Rock,134,Dorian,Relaxation,51.26,Replay,Calm,5,6,5,neutral
+269,42,Tired,7,1,6,Commuting,Morning,Noisy,EDM,86,Mixolydian,Sleep,34.04,Replay,Neutral,10,9,1,neutral
+270,25,Calm,1,4,7,Gaming,Morning,Office,Lo-fi,174,Dorian,Relaxation,27.13,Replay,Calm,9,6,4,neutral
+271,23,Excited,10,10,8,Exercising,Late Night,Noisy,Instrumental,154,Mixolydian,Relaxation,31.16,Skipped,Balanced,10,6,3,neutral
+272,25,Anxious,2,8,7,Gaming,Late Morning,Outdoors,Hip-hop,155,Mixolydian,Relaxation,67.28,Skipped,Neutral,10,8,3,neutral
+273,40,Happy,9,2,1,Commuting,Late Night,Indoors,Instrumental,82,Major,Sleep,112.9,Replay,Balanced,2,8,5,neutral
+274,24,Anxious,4,3,10,Relaxing,Afternoon,Café,Instrumental,174,Mixolydian,Mindfulness,11.3,Replay,Neutral,2,3,1,neutral
+275,22,Happy,6,3,4,Working,Night,Natural,EDM,91,Mixolydian,Relaxation,46.84,Skipped,Balanced,4,10,5,neutral
+276,27,Neutral,10,7,1,Relaxing,Night,Office,Lo-fi,144,Minor,Workout,90.31,Skipped,Neutral,6,8,3,neutral
+277,26,Frustrated,9,2,6,Gaming,Night,Outdoors,EDM,127,Major,Relaxation,59.28,Skipped,Neutral,7,1,5,neutral
+278,24,Excited,10,8,2,Studying,Evening,Natural,Hip-hop,62,Major,Workout,24.47,Skipped,Neutral,4,5,5,neutral
+279,34,Neutral,10,10,3,Commuting,Evening,Noisy,Ambient,73,Dorian,Motivation,11.97,Skipped,Balanced,1,3,5,neutral
+280,29,Excited,8,4,9,Relaxing,Evening,Indoors,Pop,137,Mixolydian,Sleep,34.17,Replay,Calm,10,10,3,neutral
+281,24,Angry,3,8,1,Relaxing,Late Morning,Office,Lo-fi,80,Dorian,Mindfulness,64.58,Skipped,Neutral,1,4,5,neutral
+282,45,Calm,9,1,9,Meditating,Evening,Café,Lo-fi,101,Mixolydian,Mindfulness,14.24,Replay,Calm,7,4,4,neutral
+283,20,Bored,9,7,7,Studying,Night,Natural,EDM,145,Mixolydian,Sleep,54.28,Replay,Calm,1,8,5,neutral
+284,42,Excited,1,6,7,Gaming,Evening,Indoors,Classical,107,Major,Sleep,12.24,Skipped,Neutral,1,4,4,neutral
+285,41,Anxious,3,7,2,Commuting,Late Night,Natural,Pop,158,Mixolydian,Focus,110.13,Skipped,Balanced,5,3,1,neutral
+286,19,Happy,6,10,1,Meditating,Afternoon,Outdoors,EDM,74,Minor,Focus,8.65,Replay,Balanced,9,2,3,neutral
+287,20,Sad,5,2,8,Exercising,Late Night,Café,Pop,178,Minor,Workout,27.43,Replay,Balanced,1,2,2,neutral
+288,40,Happy,9,1,4,Exercising,Morning,Indoors,Ambient,138,Major,Sleep,23.15,Replay,Calm,9,1,2,neutral
+289,45,Frustrated,1,2,9,Working,Afternoon,Outdoors,Rock,147,Dorian,Focus,78.73,Replay,Neutral,2,7,4,neutral
+290,41,Frustrated,7,8,2,Gaming,Evening,Café,Jazz,165,Major,Focus,34.1,Replay,Balanced,3,9,4,neutral
+291,27,Neutral,3,2,9,Relaxing,Morning,Quiet,Rock,97,Minor,Mindfulness,44.88,Replay,Calm,8,4,5,neutral
+292,29,Sad,7,9,4,Exercising,Evening,Outdoors,Ambient,173,Major,Focus,93.53,Replay,Calm,8,9,1,neutral
+293,21,Angry,10,5,3,Commuting,Morning,Outdoors,EDM,166,Minor,Relaxation,22.91,Replay,Neutral,6,10,5,neutral
+294,35,Angry,8,10,3,Exercising,Morning,Noisy,Rock,121,Minor,Motivation,43.26,Skipped,Balanced,2,4,5,neutral
+295,22,Angry,7,8,6,Studying,Evening,Café,Ambient,101,Dorian,Sleep,80.27,Skipped,Balanced,6,8,2,neutral
+296,37,Happy,10,9,1,Meditating,Night,Outdoors,Ambient,72,Major,Sleep,21.86,Replay,Neutral,1,8,1,neutral
+297,18,Bored,4,7,10,Working,Morning,Café,EDM,152,Mixolydian,Relaxation,68.72,Skipped,Calm,4,2,2,neutral
+298,38,Tired,7,6,3,Studying,Late Morning,Natural,EDM,158,Minor,Relaxation,16.1,Skipped,Calm,1,2,2,neutral
+299,35,Happy,4,6,9,Gaming,Late Night,Office,Instrumental,160,Dorian,Motivation,110.04,Replay,Balanced,4,8,1,neutral
+300,22,Anxious,4,3,7,Commuting,Afternoon,Indoors,Lo-fi,86,Major,Workout,63.9,Replay,Neutral,5,4,5,neutral
+301,27,Excited,1,9,8,Exercising,Late Morning,Café,Classical,94,Dorian,Motivation,116.22,Skipped,Balanced,6,4,1,neutral
+302,45,Frustrated,7,9,10,Commuting,Evening,Outdoors,Hip-hop,62,Major,Focus,42.03,Skipped,Balanced,4,3,1,neutral
+303,19,Calm,3,4,8,Gaming,Late Morning,Natural,Pop,129,Mixolydian,Focus,89.8,Replay,Neutral,1,3,2,neutral
+304,25,Bored,5,7,3,Exercising,Afternoon,Quiet,Lo-fi,98,Mixolydian,Sleep,73.56,Replay,Balanced,7,3,1,neutral
+305,28,Happy,4,3,6,Meditating,Late Morning,Office,Instrumental,128,Minor,Sleep,61.82,Skipped,Calm,9,10,2,neutral
+306,31,Excited,5,5,7,Relaxing,Late Morning,Outdoors,Hip-hop,78,Minor,Relaxation,100.29,Skipped,Balanced,4,2,1,neutral
+307,39,Happy,8,3,1,Meditating,Night,Outdoors,Pop,165,Mixolydian,Motivation,62.17,Skipped,Calm,5,9,5,neutral
+308,39,Bored,2,6,7,Commuting,Evening,Café,Classical,75,Dorian,Focus,22.68,Skipped,Balanced,8,9,5,neutral
+309,41,Anxious,6,9,4,Gaming,Late Night,Outdoors,Ambient,87,Mixolydian,Motivation,5.35,Skipped,Neutral,9,5,4,neutral
+310,42,Bored,5,10,10,Meditating,Night,Natural,Ambient,180,Minor,Workout,11.07,Skipped,Balanced,9,8,5,neutral
+311,35,Excited,9,3,7,Working,Morning,Indoors,Classical,119,Mixolydian,Sleep,87.78,Skipped,Balanced,5,8,2,neutral
+312,28,Bored,3,8,3,Relaxing,Late Morning,Noisy,Jazz,101,Minor,Mindfulness,33.38,Skipped,Calm,7,3,4,neutral
+313,23,Excited,2,7,5,Gaming,Morning,Quiet,EDM,126,Mixolydian,Mindfulness,64.96,Replay,Neutral,6,8,2,neutral
+314,35,Excited,7,1,2,Working,Afternoon,Natural,Rock,125,Major,Sleep,100.07,Skipped,Neutral,10,3,2,neutral
+315,40,Anxious,6,1,2,Studying,Evening,Outdoors,Rock,62,Dorian,Sleep,20.38,Skipped,Calm,6,9,4,neutral
+316,35,Neutral,2,6,2,Exercising,Late Night,Noisy,Hip-hop,163,Mixolydian,Motivation,100.9,Skipped,Neutral,9,8,5,neutral
+317,40,Sad,9,7,1,Studying,Afternoon,Noisy,Jazz,148,Major,Mindfulness,87.31,Skipped,Balanced,1,4,4,neutral
+318,36,Excited,2,3,7,Meditating,Night,Natural,Ambient,98,Major,Workout,50.41,Replay,Calm,7,7,1,neutral
+319,33,Neutral,3,9,1,Commuting,Afternoon,Café,Classical,123,Major,Focus,94.98,Replay,Calm,9,5,4,neutral
+320,36,Angry,1,7,1,Gaming,Evening,Noisy,EDM,71,Minor,Relaxation,95.07,Replay,Balanced,3,1,2,neutral
+321,26,Excited,5,9,2,Relaxing,Late Morning,Café,Ambient,154,Mixolydian,Mindfulness,19.41,Replay,Balanced,9,4,2,neutral
+322,45,Calm,10,2,8,Commuting,Evening,Indoors,Instrumental,128,Dorian,Sleep,26.74,Skipped,Balanced,5,5,2,neutral
+323,42,Angry,9,6,4,Relaxing,Evening,Noisy,Classical,159,Mixolydian,Focus,117.52,Replay,Balanced,7,3,3,neutral
+324,32,Excited,4,6,6,Exercising,Late Morning,Outdoors,Pop,63,Dorian,Workout,87.26,Replay,Neutral,10,9,5,neutral
+325,30,Sad,7,1,5,Commuting,Night,Noisy,Ambient,71,Mixolydian,Relaxation,4.27,Skipped,Neutral,6,2,1,neutral
+326,29,Happy,2,1,2,Working,Late Night,Outdoors,EDM,157,Dorian,Mindfulness,25.87,Skipped,Neutral,3,4,2,neutral
+327,18,Happy,5,2,3,Meditating,Morning,Office,Classical,132,Mixolydian,Relaxation,98.96,Skipped,Balanced,9,3,1,neutral
+328,37,Happy,2,9,5,Commuting,Evening,Noisy,Hip-hop,176,Dorian,Workout,62.61,Skipped,Balanced,1,2,4,neutral
+329,31,Anxious,7,4,7,Gaming,Evening,Café,EDM,170,Major,Mindfulness,25.02,Replay,Neutral,3,4,3,neutral
+330,42,Frustrated,7,4,2,Studying,Morning,Café,Rock,178,Minor,Mindfulness,91.67,Skipped,Calm,4,6,1,neutral
+331,44,Frustrated,10,1,5,Exercising,Late Morning,Natural,Classical,174,Dorian,Workout,9.01,Replay,Calm,8,6,2,neutral
+332,39,Calm,9,3,4,Studying,Late Night,Outdoors,Classical,67,Dorian,Focus,68.43,Replay,Neutral,7,1,4,neutral
+333,42,Bored,3,7,4,Relaxing,Afternoon,Café,Lo-fi,90,Mixolydian,Sleep,94.39,Replay,Calm,8,9,4,neutral
+334,39,Calm,9,2,10,Meditating,Evening,Indoors,Ambient,146,Mixolydian,Focus,50.15,Skipped,Balanced,6,8,5,neutral
+335,21,Tired,6,2,10,Relaxing,Late Morning,Noisy,EDM,162,Dorian,Focus,32.07,Skipped,Calm,9,4,1,neutral
+336,23,Neutral,7,8,1,Studying,Night,Quiet,EDM,78,Major,Focus,14.33,Skipped,Neutral,2,1,1,neutral
+337,20,Bored,6,4,2,Gaming,Afternoon,Office,Ambient,118,Dorian,Relaxation,83.71,Skipped,Neutral,6,2,3,neutral
+338,28,Happy,4,3,4,Exercising,Afternoon,Office,Jazz,163,Dorian,Relaxation,36.31,Skipped,Calm,6,10,1,neutral
+339,22,Neutral,5,5,3,Working,Late Morning,Noisy,EDM,173,Major,Relaxation,9.87,Replay,Neutral,10,7,5,neutral
+340,35,Neutral,2,7,4,Exercising,Late Night,Indoors,EDM,112,Mixolydian,Workout,66.63,Skipped,Calm,5,7,2,neutral
+341,34,Tired,9,3,3,Meditating,Afternoon,Office,Pop,159,Mixolydian,Workout,12.98,Skipped,Balanced,9,9,2,neutral
+342,41,Anxious,3,8,7,Relaxing,Evening,Indoors,Pop,88,Minor,Mindfulness,101.01,Replay,Balanced,1,6,3,neutral
+343,40,Anxious,1,4,3,Relaxing,Evening,Quiet,Pop,144,Major,Workout,38.4,Skipped,Calm,8,10,5,neutral
+344,29,Excited,9,7,5,Exercising,Morning,Indoors,Jazz,173,Major,Mindfulness,30.98,Skipped,Calm,1,8,4,neutral
+345,41,Calm,2,9,2,Relaxing,Evening,Indoors,Hip-hop,139,Dorian,Mindfulness,57.98,Skipped,Balanced,10,10,5,neutral
+346,43,Angry,10,8,2,Relaxing,Morning,Noisy,Classical,170,Dorian,Focus,11.59,Replay,Calm,7,3,1,neutral
+347,27,Frustrated,9,4,6,Studying,Afternoon,Outdoors,Lo-fi,172,Minor,Relaxation,78.64,Skipped,Calm,8,8,4,neutral
+348,45,Anxious,6,7,4,Exercising,Late Night,Office,Lo-fi,157,Major,Mindfulness,83.17,Skipped,Calm,4,9,2,neutral
+349,27,Anxious,2,8,9,Working,Afternoon,Indoors,Hip-hop,135,Major,Sleep,54.46,Replay,Neutral,1,9,5,neutral
+350,45,Sad,1,1,9,Working,Late Morning,Outdoors,Rock,123,Mixolydian,Relaxation,48.58,Replay,Balanced,6,9,2,neutral
+351,34,Neutral,8,8,8,Working,Late Morning,Natural,Hip-hop,134,Minor,Motivation,17.58,Skipped,Neutral,2,10,3,neutral
+352,44,Anxious,4,10,5,Studying,Afternoon,Quiet,Pop,148,Minor,Mindfulness,104.25,Replay,Neutral,9,6,3,neutral
+353,33,Angry,6,6,9,Commuting,Night,Indoors,Ambient,139,Minor,Mindfulness,79.5,Replay,Balanced,10,1,1,neutral
+354,18,Neutral,9,1,6,Relaxing,Afternoon,Office,Classical,100,Major,Mindfulness,100.64,Skipped,Neutral,3,3,2,neutral
+355,21,Excited,8,6,2,Relaxing,Late Night,Café,Rock,132,Dorian,Mindfulness,99.56,Replay,Calm,9,6,1,neutral
+356,22,Anxious,1,8,8,Commuting,Late Night,Indoors,Classical,98,Mixolydian,Motivation,8.69,Replay,Neutral,4,4,5,neutral
+357,28,Neutral,2,2,7,Meditating,Late Morning,Office,Ambient,152,Major,Motivation,45.14,Replay,Neutral,6,8,5,neutral
+358,41,Excited,6,5,3,Working,Night,Noisy,Classical,72,Major,Relaxation,51.23,Skipped,Balanced,10,9,4,neutral
+359,31,Anxious,5,5,4,Meditating,Afternoon,Outdoors,Jazz,111,Major,Mindfulness,41.38,Replay,Calm,9,2,2,neutral
+360,20,Neutral,4,2,8,Gaming,Morning,Café,Jazz,123,Mixolydian,Workout,20.47,Skipped,Calm,4,7,2,neutral
+361,31,Excited,10,6,4,Meditating,Late Morning,Outdoors,EDM,118,Minor,Sleep,61.25,Skipped,Calm,3,10,3,neutral
+362,19,Neutral,6,3,9,Studying,Evening,Quiet,Hip-hop,129,Major,Sleep,106.06,Skipped,Balanced,7,6,3,neutral
+363,26,Angry,7,10,5,Meditating,Late Night,Quiet,Pop,95,Minor,Workout,88.36,Skipped,Balanced,7,8,2,neutral
+364,30,Anxious,5,2,10,Relaxing,Afternoon,Quiet,Jazz,95,Mixolydian,Mindfulness,82.52,Replay,Balanced,5,3,1,neutral
+365,28,Bored,5,4,6,Relaxing,Late Night,Café,Instrumental,133,Dorian,Motivation,11.59,Skipped,Calm,9,5,3,neutral
+366,24,Tired,5,4,10,Commuting,Morning,Café,Hip-hop,175,Minor,Relaxation,13.05,Skipped,Neutral,3,3,4,neutral
+367,25,Happy,8,9,10,Studying,Morning,Noisy,Classical,83,Dorian,Relaxation,103.8,Replay,Neutral,7,1,3,neutral
+368,34,Anxious,8,4,5,Working,Late Night,Indoors,Classical,101,Major,Sleep,103.86,Replay,Calm,2,10,2,neutral
+369,31,Angry,8,3,1,Meditating,Night,Outdoors,Pop,125,Minor,Motivation,64.52,Replay,Balanced,5,7,2,neutral
+370,41,Anxious,6,3,6,Working,Evening,Indoors,Instrumental,161,Major,Sleep,47.37,Skipped,Balanced,6,2,4,neutral
+371,20,Bored,9,3,9,Gaming,Evening,Noisy,Pop,155,Dorian,Workout,27.1,Replay,Balanced,4,3,3,neutral
+372,18,Tired,6,6,3,Commuting,Night,Indoors,Jazz,171,Dorian,Motivation,112.1,Skipped,Calm,9,1,1,neutral
+373,33,Sad,9,3,5,Exercising,Afternoon,Café,Instrumental,131,Major,Motivation,94.43,Replay,Calm,2,8,5,neutral
+374,42,Happy,2,6,2,Meditating,Night,Café,Ambient,107,Minor,Workout,35.49,Skipped,Calm,8,4,2,neutral
+375,44,Sad,5,9,9,Working,Morning,Quiet,Ambient,119,Mixolydian,Motivation,102.1,Skipped,Neutral,10,4,1,neutral
+376,44,Excited,2,7,7,Commuting,Morning,Outdoors,Instrumental,171,Minor,Motivation,106.53,Replay,Balanced,6,4,4,neutral
+377,41,Frustrated,3,3,3,Gaming,Late Night,Indoors,Hip-hop,83,Major,Focus,17.83,Skipped,Neutral,5,9,4,neutral
+378,36,Sad,5,1,1,Gaming,Late Morning,Outdoors,Lo-fi,138,Dorian,Focus,92.57,Skipped,Balanced,6,6,5,neutral
+379,41,Excited,7,10,3,Studying,Evening,Indoors,Classical,99,Minor,Sleep,66.64,Replay,Neutral,8,2,2,neutral
+380,33,Anxious,10,8,9,Working,Late Night,Indoors,Instrumental,94,Mixolydian,Mindfulness,41.5,Skipped,Neutral,4,3,3,neutral
+381,44,Frustrated,3,5,4,Relaxing,Morning,Office,Classical,145,Mixolydian,Focus,98.61,Skipped,Neutral,3,5,4,neutral
+382,25,Angry,5,9,7,Working,Night,Natural,Lo-fi,124,Major,Motivation,7.79,Replay,Neutral,9,9,5,neutral
+383,25,Sad,10,5,1,Exercising,Late Night,Office,Pop,78,Major,Focus,40.44,Skipped,Neutral,8,2,2,neutral
+384,41,Calm,9,2,10,Meditating,Morning,Quiet,Hip-hop,147,Dorian,Mindfulness,99.82,Skipped,Balanced,1,5,4,neutral
+385,27,Frustrated,10,6,9,Working,Afternoon,Office,Lo-fi,61,Dorian,Relaxation,92.28,Skipped,Calm,9,2,1,neutral
+386,20,Bored,7,5,4,Exercising,Late Night,Quiet,Rock,171,Major,Mindfulness,57.2,Skipped,Neutral,5,2,1,neutral
+387,38,Angry,4,6,9,Relaxing,Morning,Café,Ambient,166,Major,Relaxation,54.81,Replay,Balanced,8,7,3,neutral
+388,44,Anxious,2,7,7,Working,Night,Café,Pop,88,Major,Focus,85.02,Skipped,Neutral,1,4,1,neutral
+389,29,Calm,10,5,1,Studying,Afternoon,Outdoors,Jazz,73,Minor,Workout,11.12,Replay,Balanced,8,4,5,neutral
+390,18,Tired,3,4,10,Gaming,Morning,Noisy,Hip-hop,105,Dorian,Relaxation,109.31,Replay,Balanced,4,3,5,neutral
+391,26,Tired,8,8,1,Gaming,Evening,Office,Classical,107,Dorian,Relaxation,19.32,Replay,Balanced,8,2,5,neutral
+392,28,Anxious,3,9,7,Exercising,Late Night,Quiet,Hip-hop,99,Major,Mindfulness,37.94,Skipped,Calm,6,6,5,neutral
+393,42,Neutral,3,6,10,Gaming,Night,Noisy,Jazz,165,Dorian,Mindfulness,86.96,Skipped,Balanced,2,9,2,neutral
+394,28,Excited,3,7,4,Exercising,Evening,Outdoors,Lo-fi,64,Minor,Workout,39.06,Skipped,Neutral,9,8,1,neutral
+395,30,Excited,3,7,9,Gaming,Late Morning,Café,Hip-hop,99,Minor,Workout,105.77,Skipped,Calm,10,9,1,neutral
+396,33,Angry,1,5,5,Studying,Late Morning,Outdoors,Classical,111,Major,Relaxation,24.43,Replay,Balanced,10,7,1,neutral
+397,42,Anxious,4,3,2,Studying,Evening,Natural,EDM,178,Dorian,Workout,36.54,Skipped,Balanced,5,1,1,neutral
+398,44,Excited,6,9,5,Commuting,Morning,Indoors,Instrumental,126,Mixolydian,Motivation,34.75,Skipped,Balanced,4,10,4,neutral
+399,24,Bored,4,3,6,Meditating,Afternoon,Outdoors,Instrumental,142,Mixolydian,Mindfulness,28.53,Replay,Balanced,2,3,5,neutral
+400,34,Bored,9,1,7,Meditating,Night,Quiet,Instrumental,61,Minor,Focus,108.16,Replay,Calm,2,2,5,neutral
+401,18,Sad,10,10,8,Exercising,Late Morning,Natural,Hip-hop,123,Minor,Workout,7.31,Skipped,Sad,8,9,3,negative
+402,26,Frustrated,9,7,8,Exercising,Late Night,Quiet,Ambient,133,Mixolydian,Workout,80.7,Replay,Sad,4,1,3,negative
+403,41,Sad,1,2,9,Gaming,Night,Outdoors,Hip-hop,130,Mixolydian,Mindfulness,40.63,Skipped,Tired,2,7,2,negative
+404,38,Bored,5,1,8,Studying,Night,Natural,EDM,81,Minor,Focus,87.71,Skipped,Sleepy,9,4,4,negative
+405,27,Bored,4,8,6,Gaming,Late Morning,Outdoors,EDM,178,Mixolydian,Motivation,52.3,Replay,Tired,7,9,1,negative
+406,23,Sad,6,1,7,Studying,Late Night,Natural,Classical,162,Minor,Motivation,42.44,Replay,Sleepy,5,4,4,negative
+407,30,Frustrated,9,7,1,Meditating,Evening,Office,Ambient,154,Major,Relaxation,13.94,Replay,Sad,7,6,5,negative
+408,39,Anxious,5,6,9,Relaxing,Afternoon,Natural,Rock,123,Major,Sleep,67.99,Skipped,Low,3,3,5,negative
+409,43,Angry,6,10,5,Working,Morning,Outdoors,Instrumental,152,Major,Focus,53.04,Replay,Sleepy,1,7,5,negative
+410,19,Excited,1,10,4,Commuting,Late Morning,Indoors,Rock,147,Major,Mindfulness,84.64,Skipped,Sleepy,2,10,4,negative
+411,44,Frustrated,7,1,5,Meditating,Morning,Quiet,Ambient,105,Minor,Sleep,77.0,Replay,Sad,10,4,5,negative
+412,22,Happy,3,3,6,Meditating,Evening,Natural,Ambient,155,Major,Sleep,29.5,Replay,Drained,7,1,4,negative
+413,37,Calm,8,8,1,Commuting,Morning,Natural,Lo-fi,136,Major,Workout,75.7,Replay,Sad,5,9,3,negative
+414,23,Frustrated,7,9,9,Commuting,Late Night,Natural,Pop,75,Major,Relaxation,64.35,Replay,Sleepy,9,4,4,negative
+415,32,Anxious,1,1,4,Working,Afternoon,Café,Classical,66,Mixolydian,Relaxation,55.35,Skipped,Sleepy,1,7,5,negative
+416,24,Angry,10,5,6,Exercising,Evening,Natural,Classical,84,Dorian,Sleep,86.76,Skipped,Sleepy,6,5,1,negative
+417,39,Excited,8,2,1,Exercising,Night,Indoors,Rock,153,Major,Motivation,18.87,Skipped,Tired,8,5,2,negative
+418,43,Sad,2,7,1,Relaxing,Late Night,Office,Hip-hop,112,Major,Motivation,101.65,Replay,Tired,7,6,2,negative
+419,21,Excited,3,1,2,Commuting,Afternoon,Noisy,EDM,156,Major,Workout,53.34,Replay,Low,7,6,4,negative
+420,41,Anxious,5,6,2,Studying,Morning,Café,Pop,125,Mixolydian,Relaxation,88.42,Replay,Sad,1,2,1,negative
+421,42,Calm,3,4,10,Exercising,Evening,Natural,Hip-hop,100,Minor,Motivation,81.32,Skipped,Low,5,3,1,negative
+422,43,Anxious,5,3,5,Exercising,Afternoon,Office,Hip-hop,99,Major,Sleep,88.11,Skipped,Low,7,2,5,negative
+423,21,Happy,2,7,4,Working,Night,Natural,Lo-fi,90,Dorian,Relaxation,74.95,Skipped,Drained,1,2,4,negative
+424,27,Excited,6,8,1,Working,Afternoon,Office,Hip-hop,111,Minor,Relaxation,43.52,Skipped,Sad,9,9,3,negative
+425,43,Angry,5,8,9,Relaxing,Late Night,Outdoors,Hip-hop,164,Major,Relaxation,102.91,Skipped,Drained,5,10,2,negative
+426,19,Tired,5,3,4,Commuting,Afternoon,Quiet,Rock,165,Mixolydian,Sleep,73.13,Skipped,Drained,5,3,5,negative
+427,32,Happy,2,9,7,Relaxing,Night,Indoors,Ambient,100,Mixolydian,Mindfulness,18.83,Skipped,Low,1,6,5,negative
+428,27,Angry,3,3,8,Commuting,Late Morning,Office,Jazz,137,Dorian,Relaxation,14.73,Replay,Sleepy,4,1,4,negative
+429,26,Calm,2,7,9,Commuting,Afternoon,Quiet,Pop,153,Dorian,Relaxation,97.49,Replay,Low,3,4,1,negative
+430,19,Anxious,2,3,5,Gaming,Afternoon,Indoors,Pop,95,Minor,Relaxation,53.87,Replay,Low,8,1,5,negative
+431,43,Anxious,8,6,2,Exercising,Late Night,Indoors,Instrumental,150,Mixolydian,Relaxation,77.71,Skipped,Sad,1,7,3,negative
+432,23,Frustrated,1,1,2,Gaming,Night,Natural,Classical,175,Dorian,Relaxation,64.07,Skipped,Sleepy,5,2,3,negative
+433,21,Happy,9,3,8,Relaxing,Night,Café,Jazz,137,Minor,Sleep,9.21,Skipped,Tired,8,5,4,negative
+434,22,Happy,3,9,9,Working,Night,Indoors,Hip-hop,149,Dorian,Relaxation,80.66,Replay,Sleepy,6,7,4,negative
+435,33,Neutral,9,2,5,Exercising,Afternoon,Quiet,Rock,135,Dorian,Motivation,16.9,Skipped,Sad,5,6,4,negative
+436,33,Excited,2,1,5,Gaming,Morning,Café,Classical,81,Major,Motivation,79.99,Skipped,Low,9,5,5,negative
+437,35,Frustrated,6,6,10,Studying,Late Night,Quiet,Lo-fi,130,Major,Focus,47.82,Replay,Drained,7,5,1,negative
+438,29,Frustrated,9,8,8,Gaming,Night,Natural,Jazz,93,Dorian,Workout,5.24,Skipped,Low,6,7,3,negative
+439,39,Frustrated,3,1,3,Studying,Night,Café,Ambient,165,Minor,Sleep,32.2,Replay,Low,7,3,4,negative
+440,29,Excited,1,1,7,Working,Evening,Indoors,Jazz,162,Minor,Mindfulness,21.92,Replay,Sleepy,8,1,5,negative
+441,39,Angry,10,9,3,Meditating,Evening,Café,Hip-hop,138,Major,Motivation,30.95,Replay,Low,4,2,3,negative
+442,39,Tired,5,10,7,Gaming,Morning,Café,Lo-fi,114,Mixolydian,Relaxation,52.4,Replay,Sad,8,1,1,negative
+443,28,Calm,4,6,1,Working,Evening,Café,Classical,101,Major,Workout,64.24,Replay,Drained,6,5,5,negative
+444,31,Sad,1,3,2,Meditating,Evening,Quiet,Jazz,62,Dorian,Focus,87.65,Skipped,Low,6,9,3,negative
+445,21,Excited,9,1,8,Commuting,Morning,Noisy,Ambient,172,Minor,Focus,44.42,Skipped,Tired,3,5,3,negative
+446,22,Neutral,1,4,6,Commuting,Late Morning,Quiet,Rock,166,Major,Sleep,21.39,Replay,Low,1,3,1,negative
+447,39,Frustrated,8,9,9,Gaming,Afternoon,Café,Instrumental,78,Major,Mindfulness,9.61,Replay,Sad,6,10,5,negative
+448,45,Bored,6,6,8,Meditating,Night,Indoors,Hip-hop,153,Major,Motivation,60.92,Replay,Drained,7,9,2,negative
+449,44,Excited,4,4,5,Studying,Afternoon,Noisy,Rock,92,Minor,Focus,34.99,Skipped,Drained,2,3,5,negative
+450,41,Calm,7,9,2,Relaxing,Late Morning,Outdoors,Pop,89,Mixolydian,Relaxation,75.51,Replay,Tired,4,10,3,negative
+451,37,Angry,4,6,1,Exercising,Night,Indoors,Lo-fi,159,Dorian,Mindfulness,119.5,Replay,Low,5,5,4,negative
+452,19,Tired,7,2,9,Gaming,Morning,Quiet,Hip-hop,174,Major,Sleep,10.86,Skipped,Sad,1,4,4,negative
+453,41,Frustrated,10,10,9,Exercising,Evening,Natural,Lo-fi,133,Dorian,Motivation,102.19,Skipped,Low,10,8,5,negative
+454,19,Bored,10,8,2,Working,Afternoon,Office,Classical,163,Minor,Focus,110.49,Skipped,Tired,5,5,1,negative
+455,26,Neutral,1,1,7,Exercising,Afternoon,Office,Rock,112,Dorian,Focus,93.2,Skipped,Tired,8,3,5,negative
+456,20,Happy,5,1,9,Exercising,Morning,Outdoors,Pop,143,Dorian,Workout,106.11,Skipped,Low,3,6,1,negative
+457,36,Angry,3,10,5,Gaming,Late Morning,Office,Ambient,101,Major,Mindfulness,28.56,Skipped,Sleepy,10,1,1,negative
+458,41,Calm,6,5,3,Gaming,Morning,Outdoors,Classical,136,Minor,Motivation,72.96,Skipped,Drained,1,2,5,negative
+459,28,Calm,5,5,4,Working,Morning,Outdoors,EDM,143,Minor,Focus,107.57,Skipped,Sleepy,6,4,2,negative
+460,21,Calm,5,2,3,Gaming,Morning,Office,Ambient,70,Dorian,Workout,27.85,Replay,Sleepy,8,6,1,negative
+461,22,Frustrated,7,7,3,Commuting,Morning,Indoors,Hip-hop,178,Mixolydian,Mindfulness,20.45,Replay,Low,3,2,1,negative
+462,36,Excited,8,8,4,Relaxing,Late Night,Café,EDM,60,Mixolydian,Motivation,11.5,Skipped,Drained,9,8,2,negative
+463,45,Sad,2,3,2,Meditating,Morning,Outdoors,Ambient,96,Major,Sleep,14.87,Replay,Low,1,4,4,negative
+464,24,Calm,9,5,10,Gaming,Evening,Quiet,Classical,134,Major,Workout,40.63,Skipped,Sleepy,1,9,4,negative
+465,20,Calm,4,8,7,Studying,Night,Outdoors,EDM,102,Mixolydian,Motivation,57.76,Skipped,Drained,10,1,5,negative
+466,28,Tired,4,7,7,Meditating,Morning,Natural,Classical,113,Dorian,Motivation,106.08,Replay,Drained,4,3,1,negative
+467,45,Calm,4,7,2,Commuting,Late Night,Café,Hip-hop,67,Dorian,Relaxation,115.52,Replay,Low,3,10,4,negative
+468,18,Anxious,4,7,2,Exercising,Late Night,Quiet,Lo-fi,89,Mixolydian,Relaxation,50.08,Skipped,Drained,9,9,1,negative
+469,21,Calm,3,6,4,Meditating,Late Morning,Quiet,Lo-fi,171,Mixolydian,Relaxation,118.06,Skipped,Drained,2,3,3,negative
+470,30,Excited,9,1,9,Relaxing,Afternoon,Office,Rock,93,Mixolydian,Workout,60.39,Skipped,Low,8,7,3,negative
+471,43,Neutral,5,2,10,Meditating,Late Morning,Quiet,Rock,118,Major,Relaxation,52.31,Replay,Sad,4,8,2,negative
+472,23,Angry,6,7,10,Exercising,Morning,Natural,Classical,134,Mixolydian,Mindfulness,26.46,Skipped,Sad,4,1,3,negative
+473,42,Angry,9,8,8,Exercising,Night,Noisy,Lo-fi,130,Minor,Motivation,89.11,Replay,Sleepy,10,5,5,negative
+474,35,Anxious,2,2,1,Studying,Afternoon,Outdoors,Jazz,177,Minor,Sleep,78.7,Skipped,Sad,6,8,1,negative
+475,20,Tired,6,5,9,Relaxing,Morning,Quiet,Jazz,78,Minor,Workout,58.68,Skipped,Low,5,10,3,negative
+476,25,Sad,3,5,5,Commuting,Morning,Café,Rock,90,Mixolydian,Motivation,48.84,Skipped,Sleepy,7,3,3,negative
+477,32,Frustrated,7,6,9,Meditating,Morning,Café,Hip-hop,142,Dorian,Focus,81.13,Skipped,Low,10,8,4,negative
+478,45,Bored,2,4,10,Studying,Late Morning,Outdoors,Hip-hop,60,Mixolydian,Relaxation,5.94,Skipped,Sleepy,6,3,5,negative
+479,40,Neutral,7,5,3,Relaxing,Night,Indoors,Pop,60,Mixolydian,Sleep,84.13,Replay,Tired,9,10,5,negative
+480,40,Tired,5,10,1,Gaming,Morning,Noisy,Classical,62,Mixolydian,Motivation,47.72,Replay,Drained,10,7,5,negative
+481,26,Tired,4,7,8,Commuting,Evening,Outdoors,Hip-hop,171,Dorian,Sleep,28.42,Skipped,Low,6,6,4,negative
+482,37,Bored,7,7,7,Studying,Evening,Indoors,EDM,134,Minor,Motivation,67.65,Replay,Sad,8,3,3,negative
+483,32,Excited,10,5,8,Gaming,Evening,Outdoors,Jazz,65,Dorian,Motivation,62.22,Skipped,Low,4,5,2,negative
+484,41,Calm,5,3,8,Exercising,Morning,Office,Ambient,94,Mixolydian,Sleep,52.39,Replay,Tired,8,6,3,negative
+485,20,Tired,3,4,10,Exercising,Evening,Quiet,Rock,81,Major,Focus,6.27,Replay,Sad,6,1,5,negative
+486,30,Sad,6,1,2,Commuting,Morning,Indoors,Instrumental,152,Minor,Focus,71.69,Skipped,Drained,8,2,1,negative
+487,41,Frustrated,6,5,6,Exercising,Night,Café,Ambient,75,Minor,Relaxation,11.7,Replay,Low,9,3,3,negative
+488,36,Happy,1,10,10,Relaxing,Evening,Natural,Lo-fi,81,Dorian,Sleep,62.74,Skipped,Tired,1,5,5,negative
+489,27,Bored,3,3,5,Exercising,Night,Quiet,Ambient,151,Dorian,Sleep,45.66,Replay,Sad,1,10,2,negative
+490,27,Frustrated,6,2,2,Exercising,Late Night,Noisy,Instrumental,175,Major,Motivation,102.55,Replay,Drained,1,3,5,negative
+491,30,Frustrated,9,5,5,Commuting,Late Night,Outdoors,Jazz,151,Mixolydian,Sleep,30.81,Replay,Low,10,9,2,negative
+492,29,Angry,4,7,3,Studying,Late Morning,Natural,Jazz,141,Minor,Relaxation,11.04,Skipped,Sleepy,2,7,4,negative
+493,30,Frustrated,2,5,10,Gaming,Evening,Natural,Jazz,168,Minor,Relaxation,32.94,Skipped,Tired,4,5,1,negative
+494,42,Neutral,6,7,3,Commuting,Late Night,Natural,Pop,161,Mixolydian,Mindfulness,98.27,Skipped,Drained,4,5,2,negative
+495,29,Tired,4,3,5,Commuting,Morning,Quiet,EDM,174,Minor,Relaxation,113.22,Skipped,Drained,3,2,3,negative
+496,18,Happy,5,6,4,Relaxing,Night,Indoors,Ambient,61,Major,Sleep,64.83,Replay,Sad,8,6,4,negative
+497,33,Happy,4,6,5,Gaming,Late Night,Outdoors,Hip-hop,156,Minor,Workout,31.13,Replay,Low,6,6,2,negative
+498,29,Sad,4,6,8,Relaxing,Afternoon,Indoors,Pop,101,Dorian,Focus,31.75,Replay,Tired,9,1,3,negative
+499,38,Sad,1,10,5,Studying,Late Morning,Café,Hip-hop,119,Major,Focus,3.14,Skipped,Sad,2,5,4,negative
+500,38,Calm,9,8,1,Working,Late Night,Quiet,Pop,110,Mixolydian,Focus,19.99,Skipped,Sad,10,2,1,negative
+501,30,Excited,4,5,8,Meditating,Late Night,Café,Lo-fi,136,Minor,Sleep,24.22,Replay,Drained,10,4,1,negative
+502,31,Anxious,5,7,9,Relaxing,Evening,Noisy,EDM,131,Mixolydian,Sleep,61.33,Replay,Tired,2,2,3,negative
+503,31,Happy,10,5,9,Gaming,Afternoon,Indoors,Ambient,126,Mixolydian,Workout,83.6,Replay,Sleepy,8,1,3,negative
+504,35,Neutral,4,4,5,Meditating,Late Night,Office,Classical,134,Minor,Relaxation,79.76,Replay,Drained,9,3,5,negative
+505,28,Frustrated,3,9,6,Exercising,Afternoon,Outdoors,Instrumental,99,Mixolydian,Mindfulness,81.4,Replay,Sad,1,6,5,negative
+506,32,Tired,4,2,8,Exercising,Late Night,Outdoors,Rock,107,Minor,Focus,117.14,Replay,Sleepy,5,1,4,negative
+507,39,Anxious,7,5,8,Working,Evening,Natural,Ambient,87,Major,Focus,74.15,Replay,Sleepy,7,8,4,negative
+508,34,Sad,9,7,6,Studying,Morning,Quiet,Jazz,79,Major,Workout,69.4,Replay,Sleepy,3,8,1,negative
+509,44,Excited,4,6,5,Relaxing,Afternoon,Café,Jazz,69,Dorian,Focus,57.34,Replay,Drained,10,3,2,negative
+510,22,Neutral,6,4,1,Gaming,Morning,Outdoors,EDM,82,Minor,Relaxation,43.13,Skipped,Low,2,9,2,negative
+511,19,Neutral,2,5,2,Working,Evening,Outdoors,Hip-hop,134,Mixolydian,Focus,64.51,Skipped,Tired,3,4,5,negative
+512,19,Happy,10,1,7,Studying,Afternoon,Office,Instrumental,136,Mixolydian,Motivation,111.45,Skipped,Sleepy,5,10,3,negative
+513,28,Bored,3,4,10,Commuting,Late Night,Indoors,EDM,124,Minor,Mindfulness,17.84,Replay,Drained,10,2,5,negative
+514,44,Tired,7,8,7,Meditating,Afternoon,Noisy,Instrumental,137,Dorian,Motivation,62.53,Replay,Tired,5,4,2,negative
+515,38,Calm,10,3,6,Relaxing,Late Night,Natural,Jazz,110,Major,Workout,91.26,Skipped,Sad,9,8,5,negative
+516,37,Sad,4,6,2,Working,Morning,Quiet,EDM,136,Mixolydian,Sleep,76.34,Skipped,Sad,1,6,2,negative
+517,19,Neutral,6,6,1,Relaxing,Afternoon,Natural,Hip-hop,175,Dorian,Mindfulness,101.16,Skipped,Drained,2,6,3,negative
+518,26,Sad,10,5,3,Commuting,Evening,Café,Hip-hop,172,Mixolydian,Sleep,119.13,Skipped,Sleepy,5,1,3,negative
+519,31,Calm,4,8,8,Working,Late Morning,Café,Lo-fi,79,Mixolydian,Focus,110.25,Skipped,Sad,9,8,4,negative
+520,42,Calm,9,6,10,Exercising,Night,Outdoors,Ambient,171,Mixolydian,Mindfulness,65.75,Replay,Low,7,9,2,negative
+521,41,Bored,1,7,7,Studying,Night,Office,Lo-fi,77,Dorian,Workout,55.93,Skipped,Sad,9,1,2,negative
+522,40,Calm,2,1,9,Working,Evening,Outdoors,Ambient,103,Minor,Sleep,54.26,Replay,Tired,7,7,3,negative
+523,26,Neutral,1,9,4,Gaming,Evening,Natural,Hip-hop,151,Major,Focus,84.19,Replay,Sleepy,9,8,4,negative
+524,35,Tired,7,10,7,Exercising,Afternoon,Café,Lo-fi,166,Major,Workout,64.67,Skipped,Sleepy,2,9,5,negative
+525,43,Excited,2,3,4,Meditating,Afternoon,Café,EDM,130,Dorian,Relaxation,14.26,Skipped,Low,3,8,2,negative
+526,32,Angry,2,10,1,Studying,Night,Outdoors,Instrumental,152,Minor,Mindfulness,39.94,Skipped,Low,8,5,3,negative
+527,23,Anxious,9,2,7,Exercising,Late Night,Indoors,Instrumental,161,Dorian,Focus,14.85,Replay,Sleepy,2,1,3,negative
+528,20,Calm,9,2,3,Relaxing,Night,Office,Instrumental,99,Dorian,Sleep,24.66,Skipped,Low,10,7,5,negative
+529,18,Sad,7,4,5,Meditating,Night,Indoors,Rock,180,Minor,Motivation,7.92,Replay,Sleepy,10,3,4,negative
+530,23,Anxious,2,4,2,Studying,Evening,Café,Classical,109,Mixolydian,Motivation,86.6,Replay,Sad,9,10,4,negative
+531,36,Frustrated,9,2,3,Working,Morning,Natural,Rock,138,Dorian,Relaxation,94.97,Skipped,Tired,1,10,2,negative
+532,42,Excited,6,3,1,Commuting,Late Morning,Indoors,Hip-hop,132,Dorian,Motivation,87.86,Replay,Low,8,7,4,negative
+533,37,Bored,3,5,6,Working,Evening,Café,Rock,70,Major,Sleep,56.93,Replay,Tired,8,8,2,negative
+534,45,Calm,7,2,6,Studying,Late Night,Outdoors,Lo-fi,177,Major,Mindfulness,89.48,Skipped,Sleepy,8,2,2,negative
+535,29,Happy,10,1,6,Studying,Evening,Indoors,Hip-hop,141,Mixolydian,Mindfulness,81.53,Skipped,Sad,3,8,4,negative
+536,22,Calm,4,10,9,Working,Late Night,Noisy,Ambient,75,Major,Focus,84.76,Replay,Sad,10,2,2,negative
+537,45,Calm,8,6,5,Studying,Late Night,Café,Lo-fi,119,Minor,Focus,26.07,Skipped,Sleepy,5,4,2,negative
+538,29,Calm,9,10,3,Studying,Late Night,Café,Jazz,84,Dorian,Motivation,74.34,Skipped,Tired,7,3,1,negative
+539,36,Bored,1,9,10,Working,Morning,Noisy,Hip-hop,101,Minor,Relaxation,98.35,Replay,Sad,7,9,3,negative
+540,19,Frustrated,5,6,2,Working,Evening,Office,Classical,77,Major,Focus,61.37,Skipped,Tired,1,5,5,negative
+541,36,Angry,9,8,10,Working,Late Morning,Indoors,Ambient,97,Mixolydian,Sleep,24.52,Replay,Tired,10,9,5,negative
+542,31,Frustrated,1,2,6,Commuting,Evening,Office,Instrumental,80,Mixolydian,Motivation,97.99,Skipped,Sleepy,5,7,3,negative
+543,40,Happy,2,7,4,Studying,Evening,Café,EDM,160,Minor,Relaxation,110.64,Replay,Sad,8,10,2,negative
+544,39,Angry,6,10,1,Relaxing,Late Morning,Café,Ambient,142,Dorian,Sleep,82.92,Replay,Drained,8,8,3,negative
+545,18,Anxious,5,5,3,Studying,Late Night,Noisy,Instrumental,174,Mixolydian,Workout,80.43,Replay,Sad,6,1,1,negative
+546,27,Angry,2,9,3,Commuting,Late Morning,Office,Jazz,89,Mixolydian,Sleep,86.92,Skipped,Sad,4,10,4,negative
+547,36,Anxious,10,3,9,Commuting,Late Night,Indoors,Rock,133,Minor,Motivation,83.58,Skipped,Drained,8,6,2,negative
+548,21,Angry,8,3,5,Exercising,Late Morning,Indoors,Rock,145,Dorian,Mindfulness,77.92,Replay,Sad,4,10,1,negative
+549,18,Sad,6,3,10,Meditating,Evening,Indoors,Ambient,177,Minor,Sleep,22.72,Skipped,Sleepy,5,1,5,negative
+550,44,Bored,5,1,6,Relaxing,Morning,Office,Lo-fi,160,Mixolydian,Sleep,26.96,Skipped,Sleepy,6,6,1,negative
+551,36,Calm,4,2,3,Studying,Evening,Office,Jazz,145,Minor,Relaxation,80.34,Replay,Low,8,10,1,negative
+552,44,Angry,1,10,9,Meditating,Night,Natural,Jazz,155,Dorian,Sleep,114.64,Skipped,Drained,2,1,1,negative
+553,30,Happy,2,5,7,Relaxing,Morning,Office,Instrumental,83,Minor,Mindfulness,50.09,Replay,Tired,1,3,5,negative
+554,24,Happy,10,6,1,Relaxing,Late Night,Outdoors,Classical,66,Mixolydian,Motivation,109.52,Replay,Sad,1,4,4,negative
+555,44,Calm,1,4,8,Studying,Late Morning,Indoors,Hip-hop,61,Mixolydian,Focus,113.61,Replay,Low,7,9,3,negative
+556,27,Excited,1,5,4,Relaxing,Afternoon,Office,EDM,108,Minor,Relaxation,57.64,Skipped,Tired,1,10,4,negative
+557,30,Tired,7,8,4,Studying,Night,Outdoors,Rock,101,Mixolydian,Mindfulness,16.54,Replay,Tired,9,3,5,negative
+558,18,Sad,7,1,3,Working,Late Night,Indoors,Jazz,133,Mixolydian,Focus,108.44,Replay,Low,5,10,1,negative
+559,35,Calm,9,10,1,Exercising,Afternoon,Noisy,Classical,97,Minor,Motivation,61.38,Skipped,Sleepy,2,8,2,negative
+560,36,Calm,9,6,3,Working,Night,Café,Pop,145,Major,Mindfulness,110.74,Skipped,Sad,10,3,1,negative
+561,31,Tired,4,6,8,Meditating,Morning,Noisy,Hip-hop,171,Major,Workout,62.77,Replay,Sleepy,9,3,4,negative
+562,39,Sad,6,10,10,Studying,Late Night,Café,Lo-fi,131,Major,Workout,52.21,Skipped,Sleepy,3,7,4,negative
+563,27,Frustrated,4,8,4,Studying,Late Night,Indoors,Rock,145,Minor,Motivation,105.68,Skipped,Drained,1,9,5,negative
+564,30,Angry,9,9,3,Working,Evening,Natural,EDM,145,Minor,Motivation,74.34,Replay,Low,8,10,5,negative
+565,44,Anxious,4,3,8,Meditating,Afternoon,Indoors,Classical,62,Major,Mindfulness,104.08,Replay,Sad,3,8,3,negative
+566,22,Frustrated,9,8,8,Relaxing,Night,Office,EDM,87,Mixolydian,Relaxation,103.91,Replay,Low,3,4,5,negative
+567,33,Anxious,10,5,2,Meditating,Late Morning,Café,Ambient,124,Major,Motivation,19.16,Skipped,Low,1,1,2,negative
+568,22,Excited,10,3,1,Exercising,Morning,Natural,Classical,179,Minor,Mindfulness,43.02,Replay,Sleepy,2,8,4,negative
+569,18,Frustrated,1,7,1,Commuting,Late Night,Natural,Pop,148,Major,Workout,21.26,Replay,Sleepy,3,1,4,negative
+570,18,Sad,6,2,6,Meditating,Late Morning,Noisy,EDM,165,Minor,Focus,68.81,Skipped,Tired,2,9,4,negative
+571,18,Angry,5,1,7,Working,Evening,Outdoors,Lo-fi,90,Dorian,Mindfulness,27.49,Replay,Sleepy,8,5,4,negative
+572,21,Anxious,6,4,5,Gaming,Late Morning,Quiet,Hip-hop,116,Mixolydian,Motivation,9.97,Skipped,Low,1,7,3,negative
+573,43,Calm,6,10,9,Meditating,Morning,Indoors,Hip-hop,176,Mixolydian,Focus,53.06,Skipped,Tired,7,8,2,negative
+574,43,Happy,3,7,5,Relaxing,Afternoon,Café,Hip-hop,174,Minor,Focus,40.61,Replay,Drained,10,2,5,negative
+575,30,Happy,4,1,4,Exercising,Afternoon,Noisy,EDM,177,Minor,Workout,62.41,Replay,Sleepy,5,3,1,negative
+576,37,Excited,9,2,1,Commuting,Late Night,Natural,Jazz,61,Major,Workout,91.04,Skipped,Low,2,10,2,negative
+577,30,Calm,8,7,5,Relaxing,Late Morning,Café,Pop,85,Minor,Workout,36.9,Replay,Low,10,6,4,negative
+578,44,Calm,8,5,10,Studying,Late Morning,Quiet,Ambient,113,Dorian,Workout,49.74,Skipped,Drained,3,1,4,negative
+579,37,Happy,7,6,6,Studying,Morning,Natural,Pop,96,Mixolydian,Workout,17.55,Replay,Sad,4,10,5,negative
+580,32,Sad,7,1,4,Gaming,Late Morning,Quiet,EDM,127,Mixolydian,Motivation,113.99,Skipped,Drained,8,10,5,negative
+581,23,Happy,8,5,3,Commuting,Evening,Café,Pop,121,Minor,Mindfulness,89.23,Replay,Drained,8,5,1,negative
+582,44,Sad,6,4,10,Exercising,Night,Café,Rock,174,Major,Workout,36.96,Skipped,Sleepy,2,4,5,negative
+583,38,Calm,3,3,7,Meditating,Night,Office,EDM,147,Minor,Relaxation,113.78,Skipped,Sad,2,2,4,negative
+584,35,Happy,5,2,7,Relaxing,Evening,Quiet,Rock,153,Minor,Focus,21.81,Skipped,Drained,4,2,2,negative
+585,45,Excited,8,5,5,Commuting,Late Morning,Outdoors,Classical,71,Minor,Focus,79.83,Replay,Low,4,1,4,negative
+586,22,Frustrated,6,7,1,Exercising,Morning,Office,Jazz,175,Mixolydian,Motivation,41.08,Replay,Drained,7,7,1,negative
+587,26,Neutral,8,10,2,Commuting,Afternoon,Natural,EDM,149,Mixolydian,Sleep,39.75,Skipped,Tired,4,4,1,negative
+588,22,Tired,1,2,9,Working,Afternoon,Natural,Rock,169,Major,Sleep,72.17,Skipped,Sad,5,5,3,negative
+589,38,Calm,3,1,3,Meditating,Night,Indoors,Jazz,140,Dorian,Focus,68.43,Replay,Sad,3,3,1,negative
+590,18,Happy,6,9,6,Relaxing,Night,Outdoors,Pop,93,Mixolydian,Relaxation,113.98,Skipped,Tired,7,2,1,negative
+591,21,Anxious,5,8,1,Studying,Morning,Café,Instrumental,145,Minor,Relaxation,29.3,Replay,Low,10,5,3,negative
+592,42,Angry,5,3,1,Relaxing,Late Night,Indoors,Ambient,70,Dorian,Motivation,108.75,Replay,Low,9,5,3,negative
+593,21,Sad,1,5,7,Working,Late Morning,Noisy,Jazz,118,Dorian,Focus,21.13,Skipped,Sleepy,10,4,1,negative
+594,41,Happy,6,1,9,Relaxing,Morning,Indoors,Jazz,98,Dorian,Focus,63.54,Skipped,Drained,9,4,1,negative
+595,27,Angry,3,7,1,Gaming,Late Morning,Noisy,Pop,124,Dorian,Focus,44.14,Skipped,Tired,5,5,1,negative
+596,41,Excited,4,4,4,Gaming,Afternoon,Noisy,Rock,104,Mixolydian,Motivation,96.27,Skipped,Tired,3,6,3,negative
+597,31,Bored,4,3,10,Exercising,Late Night,Café,Instrumental,124,Mixolydian,Workout,40.99,Replay,Sad,5,3,2,negative
+598,36,Angry,4,6,5,Relaxing,Morning,Quiet,Lo-fi,140,Minor,Relaxation,30.38,Skipped,Low,2,1,1,negative
+599,37,Neutral,10,4,3,Gaming,Late Night,Noisy,Jazz,100,Mixolydian,Workout,80.5,Skipped,Sad,1,3,3,negative
+600,39,Anxious,7,9,4,Meditating,Evening,Café,Pop,143,Minor,Workout,103.89,Replay,Low,8,6,4,negative
